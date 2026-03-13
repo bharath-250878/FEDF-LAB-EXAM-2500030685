@@ -1,0 +1,145 @@
+
+body{
+  margin:0;
+  font-family:'Segoe UI', sans-serif;
+  background:linear-gradient(135deg,#c3ecff,#e4d9ff);
+}
+
+.navbar{
+  background:linear-gradient(90deg,#ff7e5f,#feb47b);
+  padding:20px;
+  text-align:center;
+  color:white;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.navbar h2{
+  margin:0 0 10px 0;
+  letter-spacing:1px;
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+  margin:0 15px;
+  font-weight:600;
+  font-size:16px;
+}
+
+.navbar a:hover{
+  color:#222;
+}
+
+
+.container{
+  padding:30px;
+  text-align:center;
+}
+
+.container h2{
+  color:#4e54c8;
+  margin-bottom:20px;
+}
+
+
+.form{
+  width:320px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 6px 14px rgba(0,0,0,0.2);
+}
+
+
+
+input{
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+  font-size:14px;
+}
+
+input:focus{
+  outline:none;
+  border-color:#ff7e5f;
+}
+
+button{
+  padding:10px;
+  border:none;
+  border-radius:6px;
+  background:linear-gradient(90deg,#36d1dc,#5b86e5);
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+.card{
+  background:linear-gradient(120deg,#f6f9fc,#e0c3fc);
+  width:350px;
+  margin:15px auto;
+  padding:15px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+  text-align:left;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+.card p{
+  margin:6px 0;
+  color:#333;
+}
+
+table{
+  width:80%;
+  margin:30px auto;
+  border-collapse:collapse;
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+th{
+  background:linear-gradient(90deg,#36d1dc,#5b86e5);
+  color:white;
+  padding:12px;
+  font-size:16px;
+}
+
+
+td{
+  padding:10px;
+  border-bottom:1px solid #ddd;
+  text-align:center;
+}
+
+
+tr:nth-child(even){
+  background:#f3f6ff;
+}
+
+tr:hover{
+  background:#ffe0d3;
+}
+
+.home-img{
+  display:block;
+  margin:30px auto;
+  width:400px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
